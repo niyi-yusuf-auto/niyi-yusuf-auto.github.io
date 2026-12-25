@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yusuf Olaniyi · CV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  /* CV page only. To update the CV, edit the text below; to make a PDF, use the browser's Print > Save as PDF. */
+  .cv { max-width: 820px; margin: 0 auto; padding: 40px 32px 72px; display: flex; flex-direction: column; gap: 28px; }
+  .cv-top { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; }
+  .cv header h1 { font-size: 40px; line-height: 1.1; }
+  .cv header p { color: var(--body); margin-top: 6px; }
+  .cv .contacts { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 15px; margin-top: 10px; }
+  .cv h2 { font-size: 15px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); border-bottom: 1px solid var(--line); padding-bottom: 6px; margin-bottom: 12px; }
+  .cv ul { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 7px; font-size: 15.5px; line-height: 1.5; color: var(--body); }
+  .cv .item { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; font-size: 16px; }
+  .cv .item + .item { margin-top: 10px; }
+  .cv .item span { color: var(--muted); font-size: 15px; }
+  .cv .summary { font-size: 16.5px; line-height: 1.6; color: var(--body); }
+  .cv b { color: var(--ink); font-weight: 600; }
+  @media print {
+    @page { margin: 14mm; }
+    body { background: #fff; }
+    .no-print { display: none !important; }
+    .cv { padding: 0; gap: 16px; }
+    .cv header h1 { font-size: 28px; }
+    .cv ul, .cv .summary, .cv .item { font-size: 11pt; }
+    a { color: var(--ink); text-decoration: none; }
+  }
+</style>
+</head>
+<body>
+<div class="cv">
+  <div class="cv-top no-print">
+    <a href="index.html">← Back to the portfolio</a>
+    <button type="button" class="btn btn-outline" onclick="window.print()" style="font-family: inherit; cursor: pointer; background: none; padding: 10px 18px; font-size: 15px">Save as PDF</button>
+  </div>
+
+  <header>
+    <h1>Yusuf Olaniyi</h1>
+    <p>AI engineer · AI automation · part-time, remote</p>
+    <div class="contacts">
+      <a href="mailto:niyiyusuf.automation@gmail.com">niyiyusuf.automation@gmail.com</a>
+      <a href="https://www.linkedin.com/in/yusuf-olaniyi" target="_blank" rel="noopener">linkedin.com/in/yusuf-olaniyi</a>
+      <a href="https://github.com/Yusuf-Olaniyi" target="_blank" rel="noopener">github.com/Yusuf-Olaniyi</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Summary</h2>
+    <p class="summary">AI engineer with an MSc in Engineering AI from Carnegie Mellon University and a civil engineering background. I build AI automations that individuals and teams can rely on, and measure each one on held-out data before it ships. Looking for part-time remote work in AI engineering or automation, alongside doctoral research in AI.</p>
+  </section>
+
+  
+<section>
+  <style>
+    /* Project links: blue and underlined on screen and in the PDF, so readers can see they are clickable. */
+    .project-links a { color: #1D4ED8; text-decoration: underline; text-underline-offset: 2px; }
+    .project-links a:hover { color: #1E3A8A; }
+    @media print { .project-links a { color: #1D4ED8 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+  </style>
+    <h2>Selected projects</h2>
+
+    <div class="project">
+      <div class="project-head">
+        <h3>Inbox triage <span>· Gmail + Slack</span></h3>
+        <div class="project-links">
+          <a href="https://youtu.be/3lA2WnwlpmE" target="_blank" rel="noopener">Demo video</a>
+          <a href="https://inbox-triage-frbl.onrender.com" target="_blank" rel="noopener">Try it</a>
+          <a href="https://github.com/Yusuf-Olaniyi/inbox-triage" target="_blank" rel="noopener">Code and evaluation</a>
+        </div>
+      </div>
+      <ul>
+        <li>Sorts email by topic and urgency (rules plus an LLM), labels it in Gmail and alerts Slack.</li>
+        <li>Caught 9 of 9 urgent emails on a held-out test, with no false alarms.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <h3>Ask your database <span>· text-to-SQL</span></h3>
+        <div class="project-links">
+          <a href="https://ask-your-database.onrender.com" target="_blank" rel="noopener">Try it</a>
+          <a href="https://github.com/Yusuf-Olaniyi/ask-your-database" target="_blank" rel="noopener">Code and evaluation</a>
+        </div>
+      </div>
+      <ul>
+        <li>Turns plain-English questions into read-only SQL and returns a table or chart, with the SQL shown.</li>
+        <li>39 of 40 answers correct and 10 of 10 attacks blocked; an agent cost 15× more calls for less accuracy.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <h3>Support assistant <span>· fintech demo</span></h3>
+        <div class="project-links">
+          <a href="https://fintech-support-assistant.onrender.com/" target="_blank" rel="noopener">Try it</a>
+          <a href="https://github.com/Yusuf-Olaniyi/fintech-support-assistant" target="_blank" rel="noopener">Code and evaluation</a>
+        </div>
+      </div>
+      <ul>
+        <li>Answers only from a knowledge file, refuses advice and promises, and hands risky cases to a person.</li>
+        <li>0 unsafe replies in 33 test conversations; no customer who needed a person was missed.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <h3>Invoice and receipt extractor</h3>
+        <div class="project-links">
+          <a href="https://invoice-extractor-8h8k.onrender.com" target="_blank" rel="noopener">Try it</a>
+          <a href="https://github.com/Yusuf-Olaniyi/invoice-extractor" target="_blank" rel="noopener">Code and evaluation</a>
+        </div>
+      </div>
+      <ul>
+        <li>Reads receipts and PDFs with OCR and an LLM, checks the arithmetic, exports a CSV and routes doubtful ones to a person; all 12 auto-accepted receipts were correct.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <h3>Customer feedback digest</h3>
+        <div class="project-links">
+          <a href="https://github.com/Yusuf-Olaniyi/feedback-themes" target="_blank" rel="noopener">Code and evaluation</a>
+        </div>
+      </div>
+      <ul>
+        <li>Finds complaint themes with local embeddings and posts a weekly Slack digest quoting real reviews.</li>
+        <li>Classifier 72% vs 61% for keyword rules; clustering surfaced a "broken update" theme the labels missed.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <h3>Personal finance coach <span>· multi-agent</span></h3>
+        <div class="project-links">
+          <a href="https://personal-finance-ai-agent.onrender.com" target="_blank" rel="noopener">Try it</a>
+          <a href="https://github.com/Yusuf-Olaniyi/personal_finance_ai_agent" target="_blank" rel="noopener">Code</a>
+        </div>
+      </div>
+      <ul>
+        <li>Three agents (Google ADK) explain budget, savings and debt plans; code does every calculation, so the numbers are reliable.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <h3>SMS AI tutor</h3>
+        <div class="project-links">
+          <a href="https://github.com/Yusuf-Olaniyi/AISD_Project" target="_blank" rel="noopener">Code and evaluation</a>
+        </div>
+      </div>
+      <ul>
+        <li>Grades pupils' answers sent by text message, for learners on phones without internet.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="item"><b>MSc in Engineering AI, Carnegie Mellon University</b><span>Aug 2025 - Dec 2026</span></div>
+    <div class="item"><b>BSc in Civil Engineering, University of Lagos</b><span>2024</span></div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <ul>
+      <li><b>AI:</b> LLM APIs, structured outputs, agents, embeddings and clustering, text-to-SQL, OCR, evaluation design.</li>
+      <li><b>Engineering:</b> Python, FastAPI, SQL, pytest, Docker, GitHub Actions CI, Render.</li>
+      <li><b>Integrations:</b> Gmail (IMAP), Slack webhooks, Groq, scikit-learn, Streamlit.</li>
+    </ul>
+  </section>
+</div>
+</body>
+</html>
